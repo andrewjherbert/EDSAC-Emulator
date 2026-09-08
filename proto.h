@@ -43,10 +43,9 @@ void do_mult(ADDR n,int lflag);
 void add_into_acc(void);
 void sub_from_acc(void);
 /* printbits.c */
-void printbits_n(WORD x, int n);
-void printbits_17(WORD x);
+void printbits_n(WORD x,int n);
 void printbits_18(WORD x);
-
+void printbits_17(WORD x);
 /* shift.c */
 void shift_right(CONTROL_WORD control);
 void shift_left(CONTROL_WORD control);

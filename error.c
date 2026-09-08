@@ -3,6 +3,7 @@
  *
  * LW   01/03/90
  * LW   09/14/21 -- function headers updated to C89
+ * AJH  08/09/26 -- improved error message layout
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -20,7 +21,7 @@ void
 error(char* msg)
 {
 
-    fprintf(stderr, "%s at location %u\n"
+    fprintf(stderr, "\n\n%s at location %u\n"
                     "Order = %c %u %c\n\n",
                     msg,
                     Sequence_control_tank - 1,
