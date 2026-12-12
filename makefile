@@ -10,7 +10,7 @@ OBJS=arith.o control.o edsac.o error.o exec_ord.o \
 all: punch tprint edsac
 
 edsac: proto.h $(OBJS)
-	$(CC) $(LFLAGS) -o $@ $(OBJS) 
+	$(CC) $(CFLAGS) -o $@ $(OBJS)
 
 $(OBJS): edsac.h proto.h
 arith.o init.o: orders.h

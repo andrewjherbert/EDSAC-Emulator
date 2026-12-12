@@ -184,7 +184,7 @@ process_options(char *options)
 	case 'v':       /* set tracing verbosity */
 	    options++; /* extract number */
 	    Verbose = atoi(options);
-	    if ( !Verbose) fprintf(stderr, "v option ignored\n");
+	    if (!Verbose) fprintf(stderr, "v option ignored\n");
 	    while ( isdigit(*options) ) options++; /* skip over digits */
 	    options--; /* step back to last digit */
 	    break;
